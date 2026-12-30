@@ -1,77 +1,87 @@
-## Hi, I’m Moila Tekollo 👋
+# Hi, I'm Tekollo Moila 👋
 
-🎓 **BCom Honours Business Information Systems Student**  
-💻 **Software Developer | Systems & Backend Focus**  
-🚀 **Building smart, scalable software for real-world impact**
+### Software Engineer | Backend, APIs & Enterprise Systems
 
----
+📍 Pretoria, South Africa
 
-### 👨‍💻 About Me
-I am a **BCom BIS graduate (Cum Laude)** and **Vice-Chancellor’s Top Achiever (2024)**, currently pursuing **BCom Honours in Business Information Systems** at the University of Venda.
+I design and build web platforms, APIs and business systems that solve real organisational problems. My background in Business Information Systems helps me turn business requirements into software that people can use.
 
-I specialise in designing and developing **system-driven, backend-oriented applications** that solve real organisational and community problems. My interests include **enterprise systems, data-driven applications, APIs, and applied AI**.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/tekollo-moila-72a1a82a7)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moilascawa@gmail.com)
 
 ---
 
-### 🧠 Core Interests
-- Backend & system architecture  
-- APIs & system integration  
-- Data, analytics & business intelligence  
-- AI-assisted decision-making systems  
-- Community and enterprise technology  
+## 👨‍💻 About Me
+
+- 💼 **Junior Software Engineer and Developer** at Mupo Projex (Pty) Ltd T/A MufK Integrated
+- 🚀 **Founder** of Moila Technologies
+- 🎓 **BCom Business Information Systems (Cum Laude)**, University of Venda
+- 📚 **BCom Honours in Business Information Systems**, University of Venda
 
 ---
 
-### 🛠️ Skills & Tools
+## ⚙️ What I Do
 
-#### Languages & Frameworks
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+- **Backend development:** server-side applications with Laravel, Spring Boot and Node.js
+- **API design and integration:** REST APIs that connect systems and services
+- **Database design:** relational data models and SQL for business applications
+- **Full-stack web development:** React front ends backed by reliable services
+- **Systems analysis:** translating business requirements into technical solutions
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge)
 
-#### Frontend & Backend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![REST API](https://img.shields.io/badge/REST-API-blue?style=for-the-badge)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json)
+**Frameworks and Libraries**
 
-#### Data, AI & Tools
-![AI](https://img.shields.io/badge/AI-Intelligent%20Systems-purple?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
----
+**Databases and Tools**
 
-### 🚀 Featured Projects
-
-#### 🔴 Safrida — Emergency Response & Disaster Alert System
-A system designed to improve community safety through **real-time incident reporting, backend processing, and smart alerting mechanisms**.
-
-**Tech:** JavaScript, PHP, APIs, SQL
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0052CC?style=for-the-badge)
 
 ---
 
-#### 🟢 Smart Sales & Management System
-A business-oriented system that supports **sales tracking, inventory management, reporting, and decision support**, designed for small to medium enterprises.
+## 🚀 Featured Projects
 
-**Tech:** PHP, SQL, REST APIs, Business Logic
+### 🔴 Safrida: Emergency Response & Disaster Alert System
+Improves community safety through real-time incident reporting, backend processing and smart alerts.
 
----
+`JavaScript` `PHP` `REST APIs` `SQL`
 
-#### 🔵 Academic & Community Tech Projects
-A collection of academic and community-driven solutions focused on **process automation, data handling, and system efficiency**.
+### 🟢 Smart Sales & Management System
+Supports sales tracking, inventory management, reporting and decision-making for small to medium enterprises.
 
----
-
-### 🌐 Connect With Me
-- 💼 LinkedIn: https://www.linkedin.com/in/tekollo-moila-72a1a82a7
-- 📧 Email: moilascawa@gmail.com
-
-🔽 Explore my repositories below and follow my journey in building meaningful systems.
-
+`PHP` `SQL` `REST APIs`
 
 ---
 
+## 🏆 Achievements
 
+- 🥇 Vice-Chancellor's Top Achiever Award, University of Venda (2024)
+- 🥈 2nd place, CyberSecureTech Hackathon (CSIR)
+- 🏅 Top 3, Telkom10x Hackathon
+- 🌍 Top 6 National Finalist, Hult Prize 2026 (Team Physentry)
+
+---
+
+## 📫 Let's Connect
+
+I'm always happy to talk about software engineering, backend systems and technology for communities.
+
+- **LinkedIn:** [tekollo-moila](https://www.linkedin.com/in/tekollo-moila-72a1a82a7)
+- **Email:** [moilascawa@gmail.com](mailto:moilascawa@gmail.com)
